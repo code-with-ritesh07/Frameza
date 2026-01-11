@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎬 AI Video Generator (Text/Image → Video) — Part 1
 
-## Getting Started
+An **AI-powered Video Generator** built from scratch using **React, Next.js, TypeScript, and Tailwind CSS**.  
+This project focuses on setting up the foundation for converting **text or images into videos using AI**.
 
-First, run the development server:
+> 🚀 This is **Part 1** of a multi-part series where we build a complete, production-ready AI video generator.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features (Part 1)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Project setup with **Next.js & TypeScript**
+- Clean and scalable folder structure
+- Modern UI using **Tailwind CSS**
+- Input support for **Text & Image**
+- Ready-to-integrate AI video generation pipeline
+- Developer-friendly and extendable architecture
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **React**
+- **Next.js**
+- **TypeScript**
+- **Tailwind CSS**
+- **AI Video Generation APIs** (integration in upcoming parts)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+By code with Ritesh 
 
-## Deploy on Vercel
+youtube channel -> https://youtube.com/@codewithritesh07?si=7FBiMnOubQnHLcwn
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
